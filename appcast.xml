@@ -3,6 +3,15 @@
   <channel>
     <title>KSOUND LOOP ARCHIVE</title>
     <item>
+      <title>Versione 0.4</title>
+      <pubDate>Sat, 26 Dec 2026 16:31:04 +0000</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/AlecrimBoipeba/KSoundLoopArchive-Releases/releases/download/v0.4/KSOUND-LOOP-ARCHIVE-0.4.zip" type="application/octet-stream" sparkle:edSignature="T1w6NeDGUnD2HGZdAuzfEHn1WM0oYb+RBAfRCDJuNmuAt+3whW3SCzrUljzZJh2Vvpb/2SNWnWNYvLFeGSsADw==" length="66312103"/>
+    </item>
+
+    <item>
       <title>Versione 0.3</title>
       <pubDate>Sat, 26 Dec 2026 16:10:20 +0000</pubDate>
       <sparkle:version>39</sparkle:version>
